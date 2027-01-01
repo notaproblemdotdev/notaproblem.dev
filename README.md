@@ -1,6 +1,6 @@
 # notaproblem.dev
 
-Simple Solid.js landing page built with Vite.
+Landing page: one static `index.html`, built with Vite. It is generated from the brand sources (`site.py`).
 
 ## Requirements
 
